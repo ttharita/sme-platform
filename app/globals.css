@@ -45,6 +45,14 @@
   --radius-2xl: calc(var(--radius) * 1.8);
   --radius-3xl: calc(var(--radius) * 2.2);
   --radius-4xl: calc(var(--radius) * 2.6);
+
+  /* SME Platform Brand Colors */
+  --color-navy: #0B1E3D;
+  --color-navy-light: #1E3A5F;
+  --color-navy-dark: #06122B;
+  --color-gold: #C9A227;
+  --color-gold-light: #E8C356;
+  --color-gold-dark: #9E7B18;
 }
 
 :root {
@@ -121,9 +129,17 @@
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground antialiased;
   }
   html {
     @apply font-sans;
+    scroll-behavior: smooth;
   }
 }
+
+/* Scrollbar styling */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f1f5f9; }
+::-webkit-scrollbar-thumb { background: #94a3b8; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #1E3A5F; }
+::selection { background-color: rgba(30, 58, 95, 0.15); }
